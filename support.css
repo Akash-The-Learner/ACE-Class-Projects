@@ -1,0 +1,28 @@
+h1 {
+    color: rgb(74, 111, 149);
+    font-weight: bold
+}
+
+
+.photo {
+    color: darkgoldenrod;
+    font-weight: bolder;
+}
+
+.hobby {
+    color: deeppink;
+    font-style: italic;
+}
+
+.website {
+    color: darkgreen;
+    font-weight: 600;
+}
+
+.inputs {
+    font-weight: 500;
+}
+
+.end {
+    color: saddlebrown;
+}
